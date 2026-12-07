@@ -4,7 +4,10 @@
 This repository contains code for the research paper "Sparse adversarial control of synchronization in oscillator networks."
 
 ## Terms of Use
-This project is licensed under the MIT License. 
+This project is licensed under the MIT License. When using this code, please cite our paper:
+
+Nagahama Y and Takemoto K (2026) **Sparse adversarial control of synchronization in oscillator networks.** J. Phys. Complex. 7 045018
+doi: [10.1088/2632-072X/aec67a](https://doi.org/10.1088/2632-072X/aec67a).
 
 ## Requirements
 * Python 3.11
